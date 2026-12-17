@@ -8,7 +8,7 @@
  
 **Information security intern at a regional government agency, working toward detection and security engineering.**
  
-At work I triage alerts, investigate incedents and run application allowlisting on 800+ critical servers. At home I run a small SOC of my own: I attack my own machines, predict what the attack should leave in the logs, write the detection, prove it fires, and write down what it misses.
+At work I triage alerts, investigate incidents and create policies and app definitions on 800+ critical servers managing our allowlisting tool. At home I run a small SOC of my own: I attack my own machines, predict what the attack should leave in the logs, write the detection, prove it fires, and write down what it misses.
  
 I also build local AI tools for security work, and I design them so the AI can read but can't act on its own.
  
